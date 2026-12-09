@@ -23,7 +23,7 @@ export default function ZupiluCase({ p }: { p: Project }) {
     <section className="zp-gal" aria-label="Aplicações da marca">
       <Fig i={m.store} eager className="zp-wide" />
       <div className="zp-row zp-a"><Fig i={m.book} /><Fig i={m.button} className="zp-drop" /></div>
-      <div className="zp-row zp-b"><Fig i={m.mascot} /><Fig i={m.palette} className="zp-pal" /></div>
+      <Fig i={m.mascot} className="zp-solo" />
       <div className="zp-yellow"><Fig i={m.cards} className="zp-wide" /></div>
       <div className="zp-row zp-c"><Fig i={m.bag} /><Fig i={m.uniform} /></div>
     </section>

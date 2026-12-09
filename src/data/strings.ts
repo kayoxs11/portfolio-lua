@@ -6,7 +6,7 @@ export const person = {
 // Fill these in to show them; empty values are hidden everywhere (footer + contact page).
 export const contacts = { instagram: "", email: "", whatsapp: "" };
 export const bio = [
-  "Meu nome é Luane Karine. Sou uma pessoa que gosta de aprender coisas novas, desenvolver a criatividade e transformar ideias em realizações. Tenho interesse pela área de criação, papelaria personalizada e empreendedorismo, atividades que me permitem expressar minha criatividade e dedicação.",
+  "Sou uma pessoa que gosta de aprender coisas novas, desenvolver a criatividade e transformar ideias em realizações. Tenho interesse pela área de criação, papelaria personalizada e empreendedorismo, atividades que me permitem expressar minha criatividade e dedicação.",
   "Sou uma mulher de fé, que valoriza a família, os estudos e os princípios cristãos. Acredito que cada experiência é uma oportunidade de crescimento e que, com dedicação, determinação e confiança em Deus, podemos alcançar nossos objetivos.",
   "Estou sempre em busca de novos conhecimentos e de oportunidades para crescer pessoal e profissionalmente.",
 ];
@@ -25,9 +25,9 @@ export const t = {
   ] as const,
   hero: {
     kicker: "Portfólio · Design Gráfico",
-    title: ["Transformar", "ideias em", "realizações."],
+    title: ["Nem tudo começa", "com uma ideia.", "Algumas coisas", "começam com", "um propósito."],
     intro:
-      "Sou Luane Karine, estudante de Design Gráfico. Este portfólio reúne os projetos da minha trajetória acadêmica.",
+      "Oiê, me chamo Luane Karine, estudante de Design Gráfico. Este portfólio reúne alguns dos projetos da minha trajetória acadêmica.",
     photoAlt:
       "Luane Karine sorrindo, de camisa verde, cercada por ícones de design: notebook, mesa digitalizadora, leque de cores, caneta vetorial, pincéis e lâmpada.",
   },

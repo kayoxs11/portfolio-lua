@@ -80,8 +80,6 @@ export function PaletteSection({ c }: { c: CaseStudy }) {
       <Reveal><ul className="pl-sw" style={{ ['--n' as string]: c.palette.length }}>{c.palette.map((h, i) =>
         <li key={i} style={{ background: h, color: lum(h) > .2 ?'#1F1D1B' : '#FFFFFF', boxShadow: lum(h) > .85 ? 'inset 0 0 0 2px #E7E2DA' : undefined }}>
           <span className="pl-i">{String(i + 1).padStart(2, '0')}</span><span className="pl-hex">{h}</span></li>)}</ul></Reveal>
-      <Reveal className="pl-orig"><figure><img src={c.paletteImg.src} alt={c.paletteImg.alt} width={c.paletteImg.w} height={c.paletteImg.h} loading="lazy" decoding="async" />
-        <figcaption>Paleta original</figcaption></figure></Reveal>
     </div>
   </section>)
 }

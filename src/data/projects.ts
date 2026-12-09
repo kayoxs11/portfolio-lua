@@ -3,22 +3,22 @@ import type { Project, Slot } from '../types'
 // Texts are pt-BR renderings of the client's confirmed wording; nothing beyond that is stated.
 const img = (file: string, alt: string): Slot => ({ file, label: 'Imagem principal do projeto', ready: true, alt })
 export const projects: Project[] = [
-  { id:'01', slug:'zupilu', title:'ZUPILU', accent:'#F9EEC1', segment:'Papelaria infantil',
+  { id:'01', slug:'zupilu', title:'Zupilu', accent:'#F9EEC1', segment:'Papelaria infantil',
     concept:'Um mundo onde cada rabisco vira uma aventura!', personality:'Alegre, criativa, espontânea, divertida e acolhedora.',
     audience:'Crianças de 3 a 10 anos e seus pais.', image: img('imagem-principal.jpg', 'Botton com o logotipo ZUPILU') },
   // Segment supported by the artwork: shoe-store mockups and the gift card text "Escolha o seu calçado favorito na DUPEPÉ!".
-  { id:'02', slug:'dupepe', title:'DUPEPÉ', accent:'#D8F0EC', segment:'Calçados infantis',
+  { id:'02', slug:'dupepe', title:'Dupepé', accent:'#D8F0EC', segment:'Calçados infantis',
     image: img('mockup-mascote-pelucia.jpg', 'Pelúcia da lagarta colorida, mascote da DUPEPÉ') },
-  { id:'03', slug:'fruvili', title:'FRUVILI', accent:'#C1DCD7', segment:'Alimentação infantil',
+  { id:'03', slug:'fruvili', title:'Fruvili', accent:'#C1DCD7', segment:'Alimentação infantil',
     concept:'Pequenos sabores, grandes sorrisos!', personality:'Divertida, saborosa, colorida, saudável e acolhedora.',
     audience:'Crianças de 3 a 10 anos e suas famílias.', image: img('mockup-uniforme.jpg', 'Atendente com boné e avental verdes da FRUVILI') },
-  { id:'04', slug:'mipoki', title:'MIPOKI', accent:'#F9E2E8', segment:'Moda infantil',
+  { id:'04', slug:'mipoki', title:'Mipoki', accent:'#F9E2E8', segment:'Moda infantil',
     concept:'Roupas para vestir a infância de alegria!', personality:'Alegre, carinhosa, espontânea e moderna.',
     audience:'Crianças de 0 a 10 anos e seus responsáveis.', image: img('mockup-sacola.jpg', 'Sacola verde, amarela e coral com o logotipo MIPOKI') },
   // Segment supported by the artwork: "Jardinagem infantil" appears on the storefront and store mockups.
-  { id:'05', slug:'plantie', title:'PLANTIÊ', accent:'#E3F1D5', segment:'Jardinagem infantil',
+  { id:'05', slug:'plantie', title:'Plantiê', accent:'#E3F1D5', segment:'Jardinagem infantil',
     image: img('mockup-uniforme-jardineira.png', 'Atendente com camisa verde e avental PLANTIÊ') },
-  { id:'06', slug:'tumbilu', title:'TUMBILU', accent:'#F9E2E8', segment:'Loja de brinquedos e pelúcias infantis',
+  { id:'06', slug:'tumbilu', title:'Tumbilu', accent:'#F9E2E8', segment:'Loja de brinquedos e pelúcias infantis',
     concept:'Um abraço de diversão em cada brincadeira!', personality:'Carinhosa, divertida, acolhedora e encantadora.',
     direction:'Inspiração kawaii, baseada em ursinhos e pelúcias, com aparência comercial moderna.',
     image: img('mockup-uniforme-vendedora.png', 'Vendedora com camisa polo TUMBILU na loja de brinquedos') },
