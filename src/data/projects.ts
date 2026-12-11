@@ -22,7 +22,7 @@ export const projects: Project[] = [
     concept:'Um abraço de diversão em cada brincadeira!', personality:'Carinhosa, divertida, acolhedora e encantadora.',
     direction:'Inspiração kawaii, baseada em ursinhos e pelúcias, com aparência comercial moderna.',
     image: img('mockup-uniforme-vendedora.png', 'Vendedora com camisa polo TUMBILU na loja de brinquedos') },
-  { id:'07', slug:'papato', title:'PAPATO', accent:'#EFE6F5', segment:'Calçados infantis',
+  { id:'07', slug:'papato', title:'Papato', accent:'#EFE6F5', segment:'Calçados infantis',
     concept:'Pequenos passos, grandes aventuras!', personality:'Divertida, acolhedora, carinhosa, criativa e confiável.',
     audience:'Crianças de 1 a 10 anos e seus pais.',
     direction:'Inspiração no universo kawaii e em personagens fofos, especialmente o patinho mascote da Papato.',
