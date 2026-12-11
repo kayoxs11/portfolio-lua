@@ -86,7 +86,7 @@ export function PaletteSection({ c }: { c: CaseStudy }) {
 
 // ——— Short description (confirmed information only) ———
 export function InfoSection({ p, c, count }: { p: Project; c: CaseStudy; count: number }) {
-  const info: [string, string | undefined][] = [[t.sections.concept, p.concept], [t.sections.personality, p.personality], [t.sections.audience, p.audience], [t.sections.direction, p.direction]]
+  const info: [string, string | undefined][] = [[t.sections.concept, p.concept], [t.sections.personality, p.personality], [t.sections.audience, p.audience], [t.sections.direction, p.direction], [t.sections.positioning, p.positioning]]
   const rows = info.filter(([, v]) => v)
   return (<section className="bc-info" style={themeVars(c)} aria-label="Sobre a marca">
     <Reveal>{p.segment && <p className="bc-seg">{p.segment}</p>}<h2>{p.title}</h2></Reveal>

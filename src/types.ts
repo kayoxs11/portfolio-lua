@@ -1,7 +1,7 @@
 export interface Slot { file: string; label: string; ratio?: string; ready?: boolean; alt?: string }
 export interface Project {
   id: string; slug: string; title: string; accent: string;
-  segment?: string; concept?: string; personality?: string; audience?: string; direction?: string;
+  segment?: string; concept?: string; personality?: string; audience?: string; direction?: string; positioning?: string;
   // Card cover: an original supplied image in public/projects/<slug>/.
   image: Slot
   /** Single-image project (no brand case study): full-width card at the image's natural ratio. */

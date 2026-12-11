@@ -48,6 +48,7 @@ export const t = {
     personality: "Personalidade",
     audience: "Público-alvo",
     direction: "Direção criativa",
+    positioning: "Posicionamento",
   },
   prev: "Anterior",
   next: "Próximo",

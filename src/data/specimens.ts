@@ -72,6 +72,30 @@ export const fontMasks: Record<string, { aa: Mask; glyphs: Mask }> = {
    "w": 927,
    "h": 983
   }
+ },
+ "transforma-script": {
+  "aa": {
+   "src": "/type/transforma-script/aa.png",
+   "w": 665,
+   "h": 382
+  },
+  "glyphs": {
+   "src": "/type/transforma-script/alfabeto.png",
+   "w": 1029,
+   "h": 772
+  }
+ },
+ "shailey-morgance": {
+  "aa": {
+   "src": "/type/shailey-morgance/aa.png",
+   "w": 587,
+   "h": 382
+  },
+  "glyphs": {
+   "src": "/type/shailey-morgance/alfabeto.png",
+   "w": 816,
+   "h": 781
+  }
  }
 }
 export const phraseMasks: Record<string, Mask> = {
@@ -124,5 +148,15 @@ export const phraseMasks: Record<string, Mask> = {
   "src": "/projects/tumbilu/tipografia-bahnschrift.png",
   "w": 959,
   "h": 140
+ },
+ "papato/primary": {
+  "src": "/projects/papato/tipografia-transforma-script.png",
+  "w": 1361,
+  "h": 279
+ },
+ "papato/secondary": {
+  "src": "/projects/papato/tipografia-shailey-morgance.png",
+  "w": 790,
+  "h": 146
  }
 }

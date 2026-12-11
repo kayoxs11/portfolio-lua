@@ -5,7 +5,7 @@ import { zupiluLogo, zupiluMockups } from './zupilu'
 const im = (slug: string) => (file: string, w: number, h: number, alt: string): Img => ({ src: `/projects/${slug}/${file}`, w, h, alt })
 const tf = (role: Typeface['role'], name: string, key: string, live?: string, accents = true, extra: Partial<Typeface> = {}): Typeface => ({ role, name, key, live, accents, ...extra })
 
-const d = im('dupepe'), f = im('fruvili'), m = im('mipoki'), p = im('plantie'), t = im('tumbilu')
+const d = im('dupepe'), f = im('fruvili'), m = im('mipoki'), p = im('plantie'), t = im('tumbilu'), pa = im('papato')
 
 export const cases: Record<string, CaseStudy> = {
   zupilu: {
@@ -116,5 +116,24 @@ export const cases: Record<string, CaseStudy> = {
     palette: ['#231F20', '#C2188B', '#F6861F', '#D8E7F6'],
     paletteImg: t('paleta-de-cores.jpg', 186, 139, 'Paleta original TUMBILU: #231F20, #C2188B, #F6861F e #D8E7F6'),
     theme: { hero: '#C2188B', stripe: '#F6861F', gal: '#D8E7F6', band: '#F6861F', ink: '#231F20', info: '#C2188B', infoInk: '#FFFFFF', infoAccent: '#D8E7F6' },
+  },
+  papato: {
+    slug: 'papato',
+    logo: pa('logo-principal.png', 850, 388, 'Logotipo PAPATO: patinho verde-água de botas lilás caminhando ao lado do nome Papato em terracota, lilás e amarelo'),
+    gallery: [
+      { kind: 'wide', img: pa('mockup-fachada-loja.png', 1672, 941, 'Fachada da loja PAPATO em verde-água, lilás e amarelo, com vitrine de calçados infantis e patinho em neon ao fundo') },
+      { kind: 'pair', cols: '7fr 5fr', drop: 'b', align: 'start',
+        a: pa('mockup-primeiro-passo.png', 1536, 1024, 'Mãe calçando tênis lilás com patinho em um bebê sorridente, ao lado da sacola e da caixa PAPATO'),
+        b: pa('mockup-uniforme-vendedora.png', 1199, 1312, 'Vendedora com camisa polo branca e lilás e avental roxo PAPATO') },
+      { kind: 'band', img: pa('mockup-caixa-tenis-e-patinho.png', 1536, 1024, 'Caixa PAPATO aberta com tênis de bebê lilás e pelúcia de patinho amarelo com gravata-borboleta') },
+      { kind: 'pair', cols: '5fr 7fr', align: 'center',
+        a: pa('mockup-sacola-laco-roxo.png', 1312, 1199, 'Sacola branca, roxa e amarela com laço roxo e o logotipo PAPATO'),
+        b: pa('mockup-cartoes-de-visita.png', 1535, 1024, 'Cartões de visita PAPATO, frente com o logotipo e verso com WhatsApp, Instagram @papato_oficial e Olinda - PE') },
+    ],
+    type: [tf('primary', 'Transforma Script', 'transforma-script'), tf('secondary', 'Shailey Morgance', 'shailey-morgance')],
+    phrase: 'Pequenos passos, grandes aventuras!',
+    palette: ['#22B89D', '#FFD13E', '#B95133', '#B69CCA', '#141112'],
+    paletteImg: pa('paleta-de-cores.png', 478, 590, 'Paleta original PAPATO: #22B89D, #FFD13E, #B95133, #B69CCA e #141112'),
+    theme: { hero: '#22B89D', stripe: '#FFD13E', gal: '#F6F1FA', band: '#B69CCA', ink: '#141112', info: '#B95133', infoInk: '#FFFFFF', infoAccent: '#FFD13E', head: '#FFFFFF' },
   },
 }

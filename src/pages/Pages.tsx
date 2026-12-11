@@ -34,7 +34,10 @@ export function Home() {
 export function Projects() {
   useTitle('Projetos')
   return (<Page><section className="sec"><h1 className="h1">{t.pageProjects}</h1><p className="lead">{t.pageIntro}</p>
-    <div className="mosaic">{projects.map((p,i) => <Reveal key={p.id} className={p.single ? 'mw' : `m${i%4}`}><Card p={p} tall={i%4===1||i%4===2}/></Reveal>)}</div></section></Page>)
+    <div className="mosaic">{projects.map((p,i) => {
+      // A card left without its row partner (next is a full-width single, or nothing) takes the offset wide slot.
+      const k = !p.single && i%2===0 && (!projects[i+1] || projects[i+1].single) ? 3 : i%4
+      return <Reveal key={p.id} className={p.single ? 'mw' : `m${k}`}><Card p={p} tall={k===1||k===2}/></Reveal>})}</div></section></Page>)
 }
 
 export function ProjectPage() {
